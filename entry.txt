@@ -1,0 +1,1 @@
+v2.4.1: snooze cap raised 3 to 9 after 7 snoozes in 63 minutes before 07:12; alarm reclassifies 06:30 as 'aspirational'. BUG-4821 closed: user is the bug.
